@@ -2,6 +2,10 @@
 
 # Laravel Go Buffer
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-buffer?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-buffer/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-buffer/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-buffer/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-buffer?style=flat-square)](LICENSE.md)
+
 Buffer API client for [Laravel for Go](https://go.laravel.com): user, profiles and schedules, pending and sent updates, and creating, editing, sharing, deleting and shuffling posts.
 
 Go port of [jeffersongoncalves/laravel-buffer](https://github.com/jeffersongoncalves/laravel-buffer). A refused call is a `*buffer.APIError` (the body's `error` or `message`, the status and the whole body) instead of a `null`.
